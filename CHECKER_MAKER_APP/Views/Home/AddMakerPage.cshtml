@@ -1,0 +1,35 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<h2>Login Form</h2>
+    @model CHECKER_MAKER_APP.BRIDGE.MakerInfo
+    @using (Html.BeginForm("SubmitMaker", "Home", FormMethod.Post))
+    {
+        <div class="container">
+            <label for="uname"><b>Name</b></label>
+            @Html.TextBoxFor(m => m.Name, new { @name = "Name", @type = "text", @id = "Name", @class = "form-control" })
+
+            <label for="Dept"><b>Department</b></label>
+            @Html.TextBoxFor(m => m.Dept, new { @name = "Dept", @type = "text", @id = "Dept", @class = "form-control" })
+
+            <label for="Dob"><b>DOB</b></label>
+            @Html.TextBoxFor(m => m.Dob, new { @name = "Dob", @type = "text", @id = "Dob", @class = "form-control" })
+
+            <label for="DOJ"><b>DOJ</b></label>
+            @Html.TextBoxFor(m => m.Doj, new { @name = "DOJ", @type = "text", @id = "DOJ", @class = "form-control" })
+
+            <label for="Designation"><b>Designation</b></label>
+            @Html.TextBoxFor(m => m.Designation, new { @name = "Designation", @type = "text", @id = "Designation", @class = "form-control" })
+
+            <label for="MobNo"><b>Mobile No</b></label>
+            @Html.TextBoxFor(m => m.MobNo, new { @name = "MobNo", @type = "text", @id = "MobNo", @class = "form-control" })
+
+            <label for="Reason"><b>Reason</b></label>
+            @Html.TextBoxFor(m => m.Reason, new { @name = "Reason", @type = "text", @id = "Reason", @class = "form-control" })
+        
+
+            <button class="btn btn-danger" type="submit">Click here for submit</button>
+        </div>
+    }
